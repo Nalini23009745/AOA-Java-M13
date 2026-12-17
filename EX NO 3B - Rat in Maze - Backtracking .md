@@ -29,10 +29,7 @@ Explanation: One possible way is : left -> down -> left -> down -> right -> down
 
 ## Program:
 ```
-/*
-Developed by: SURYAMALAR V
-Register Number: 212223230224
-*/
+
 import java.util.*;
 
 public class Main {
