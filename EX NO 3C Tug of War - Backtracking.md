@@ -31,10 +31,6 @@ Constraints:
 
 ## Program:
 ```
-/*
-Developed by: SURYAMALAR V
-Register Number:  212223230224
-*/
 
 import java.util.Scanner;
 public class Solution {
