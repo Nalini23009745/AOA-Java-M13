@@ -30,10 +30,7 @@ For example:
 
 ## Program:
 ```java
-/*
-Developed by: NALINI P
-Register Number: 212223220063
-*/
+
 import java.util.Scanner;
 
 public class SudokuSolver {
